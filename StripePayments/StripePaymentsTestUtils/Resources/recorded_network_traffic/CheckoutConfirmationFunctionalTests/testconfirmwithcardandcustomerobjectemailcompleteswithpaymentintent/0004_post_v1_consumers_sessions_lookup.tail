@@ -1,0 +1,331 @@
+POST
+https:\/\/api\.stripe\.com\/v1\/consumers\/sessions\/lookup$
+200
+application/json
+access-control-allow-methods: GET, HEAD, PUT, PATCH, POST, DELETE
+content-security-policy: base-uri 'none'; default-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self'; script-src 'self' 'report-sample'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests; report-uri https://q.stripe.com/csp-violation?q=6HryEnU-5TqcAAWtAvdboV1AAJgc4Sl06Tx6prhCo1VrlJKcINjXP8P2dE8zRpd4fqlxfpdz_rS6jBl2; report-to csp
+Server: nginx
+Cache-Control: no-cache, no-store
+reporting-endpoints: csp="https://q.stripe.com/csp-report-v2?q=6HryEnU-5TqcAAWtAvdboV1AAJgc4Sl06Tx6prhCo1VrlJKcINjXP8P2dE8zRpd4fqlxfpdz_rS6jBl2&t=1"
+x-wc: 3c3
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Access-Control-Allow-Origin: *
+stripe-should-retry: false
+x-stripe-priority-routing-enabled: true
+report-to: {"group":"csp","max_age":8640,"endpoints":[{"url":"https://q.stripe.com/csp-report-v2?q=6HryEnU-5TqcAAWtAvdboV1AAJgc4Sl06Tx6prhCo1VrlJKcINjXP8P2dE8zRpd4fqlxfpdz_rS6jBl2&t=1"}],"include_subdomains":true}
+request-id: req_YNat5LJWYW3O4S
+x-stripe-routing-context-priority-tier: api-testmode
+Content-Length: 11641
+Vary: Origin
+Date: Tue, 01 Dec 2026 20:48:54 GMT
+original-request: req_YNat5LJWYW3O4S
+stripe-version: 2026-09-30.endive
+idempotency-key: 83f2b1ce-eda4-432a-92e8-b17ebc461cfb
+access-control-expose-headers: Request-Id, Stripe-Manage-Version, Stripe-Should-Retry, X-Stripe-External-Auth-Required, X-Stripe-Privileged-Session-Required
+access-control-max-age: 300
+access-control-allow-credentials: true
+Content-Type: application/json
+X-Stripe-Mock-Request: email_address=test%40example\.com&email_source=customer_email&request_surface=ios_payment_element&session_id=elements_session_1Rju5j6gSJD
+
+{
+  "link_modal_settings" : {
+    "disable_external_team_app_crypto" : false,
+    "disable_external_team_app_balance" : false,
+    "disable_external_team_app_upi" : false,
+    "disable_external_team_app_pix" : false,
+    "disable_external_team_app_banking" : false,
+    "disable_external_team_app_sepa_bank_account" : false,
+    "disable_external_team_app_klarna" : false
+  },
+  "redacted_payment_details" : [
+
+  ],
+  "error_message" : null,
+  "suggested_email" : null,
+  "link_brand" : "link",
+  "displayable_payment_details" : {
+    "default_card_brand" : null,
+    "requires_recollection" : null,
+    "default_payment_type" : "BANK_ACCOUNT",
+    "last_4" : null,
+    "number_of_saved_payment_details" : 2
+  },
+  "experiments" : [
+    {
+      "response_id" : "",
+      "experiment_name" : "lae_dl_otp",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_pe_improved_change_pm_ui",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_pe_improved_change_pm_ui_aa",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_ulm_prominent_branding",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_ulm_add_card_nickname",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "guacamole_resend_otp_v2",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "lae_resend_otp",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "guacamole_returning_green_pay_button",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_lae_resend_otp",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_inline_otp_spacing_v2",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "wanderlust_benchmarking",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_lae_inline_resend_otp",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_lae_inline_resend_otp_aa",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_legacy_pe_accelerated_partial_cookie",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_legacy_pe_accelerated_partial_cookie_aa",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_legacy_cookie_pay_another_way",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_legacy_cookie_pay_another_way_aa",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_pe_ulm_cookied_alt_pms_preference",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_inline_otp_spacing",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_ece_recognized_user_uprank_aa",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_ece_recognized_user_uprank",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_pe_ulm_guest_checkout_options",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_ulm_failed_payment_recovery",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_ulm_failed_payment_recovery_aa",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    },
+    {
+      "response_id" : "",
+      "experiment_name" : "link_dl_pe_green_secure_click_btn",
+      "event_id" : "2bcdce1b-1415-4612-8644-29e4188af770",
+      "variant" : "control"
+    }
+  ],
+  "link_auth_intent" : null,
+  "settings" : {
+    "global_backup_pm_enabled" : false,
+    "found_using_partial_cookie" : false,
+    "is_opted_out_of_sms" : false,
+    "eligible_for_ce_modal_with_postal_requirement" : false,
+    "has_previous_merchant_relationship" : false,
+    "has_passkey" : false,
+    "purchase_protections_holdback" : null,
+    "trusted_merchant" : false,
+    "eligible_for_ce_modal" : false,
+    "email_otp_verify_phone_despite_sms_otp" : true,
+    "link_app_redirect_token" : null,
+    "is_trusted_session" : false,
+    "use_embedded_klarna" : true,
+    "email_otp_requires_additional_info" : true,
+    "full_name_collection_required" : false
+  },
+  "exists" : true,
+  "consent_ui" : null,
+  "onboarded_to_balance" : null,
+  "shipping_addresses" : [
+
+  ],
+  "publishable_key" : "pk_test_51KwTlcH6zk5p8hmQePnyQoQwCoNkkU69MygmRYWBdqhH89enbVv4Q4ff8dPJwJQpQ8TcZ0NMjaoWwviWzujdP9zg00yHOieGJh",
+  "available_partner_accounts" : [
+
+  ],
+  "auth_session_client_secret" : null,
+  "account_id" : "acct_1KwTlcH6zk5p8hmQ",
+  "avatar" : null,
+  "sms_outage_message" : null,
+  "consumer_session" : {
+    "link_session_key" : "lsk_7Ur6FX8vD7qE6yWa65epocuWas090ecMx0cFanma1t8hWbRn4869usaI4g0Dajz0Rg3x5c5heVvfra0nZ2g6dRzf5y3qocsV2drfTfevLeO93gAa1S88sdVF2B2eL598h22n2jGe25aRW3Nx0ax6C2g2bcdm1N65nAbX9cyC1A8axv0bp04HfgobVZgpi75v3OzegJc19c3U2eD63M7nH4HT7bY3tk19A6MyfFiaJpchm8qOe84gGHaLjbYV217gGF23K3VMeU890w9AF1sh8w2dbf4IO7KbfPggRCeK77DE2OO05aeQMaptaoE28P2JZ4sB4nI59B3Tq5Ro2kz3sO0XL03XaU8cjC4oXflB4KS3831T75Sv9Vndhi37v5ki7wxeOYfPg6aebws3oM8VZ1bB2dZ41I",
+    "mobile_fallback_webview_params" : {
+      "webview_requirement_type" : "notrequired",
+      "webview_open_url" : null
+    },
+    "current_authentication_level" : "NOT_AUTHENTICATED",
+    "downscoped_link_session_key" : null,
+    "email_address" : "test@example.com",
+    "phone_number_country" : null,
+    "support_payment_details_types" : [
+      "CARD",
+      "BANK_ACCOUNT",
+      "KLARNA",
+      "PIX",
+      "CRYPTO",
+      "UPI"
+    ],
+    "verification_sessions" : [
+
+    ],
+    "available_verification_factors" : [
+      {
+        "id" : "casvf_YNUYUr3xb88iKcnAyhgDsIwQklw0i9jJJeASj2FStGj36vtQC_ZhoT_G4w4tPJI7SwE9_CL2K8iRrg6jM9CFRwBEn_r9djCmFg6SVyOArfBbsqUyAmBFKCYwk5n5yRzK5QD_Xue8pRRMdwaqCd7ucB_5H1qW65-qzTqafzR6idOk-mbzV7157u9pCifGeQuYNac0X_uAE7dm0AKd2Gr84VBi",
+        "identifier_last_verified_at" : null,
+        "provides_further_verification" : true,
+        "temporarily_disabled" : false,
+        "auto_prompt_login" : true,
+        "type" : "SMS"
+      },
+      {
+        "id" : "casvf_Q5Riu05ZSGZZvM5vCa9CkrLZBK7bXwhL-eotjs5vYfs3R2p8GMXxpBtN9vZCut973fl0nfm7WXkJrefrMfMpwwLUk9AP4oEpGhGpQhl3qSJvuenq2Co2Qiyfk7TN_USFFZ0WD1QNVsl2BXolnZ3wjg3XlCuR0GK_VZGmcY_AnY89QQb1_I3ggqve4U-jHexTFAIWvaA1_TnwwDGsSYXFmDfI",
+        "identifier_last_verified_at" : null,
+        "provides_further_verification" : true,
+        "temporarily_disabled" : false,
+        "auto_prompt_login" : true,
+        "type" : "EMAIL"
+      },
+      {
+        "id" : "casvf_gOe8VmemkVWHY05sE5dNrz8ot4q-O4Y-ZdRO3cH4jIVQa5vFzYIGYZbzRensbwlFDR5XPtWnSingOZTPf50AdMvkIl_giWH9t8LJEPuSCCuhvl4DQzXlnEpdMJw19puETaYLL5dW3AS-BrXfJa5gKdeNo_v0DhfX-5aPiDPXrBazlVrkMAh2jdojk1rL2Tr3E4k58KUxa156FVSIOtVfC3K9",
+        "identifier_last_verified_at" : null,
+        "provides_further_verification" : true,
+        "temporarily_disabled" : false,
+        "auto_prompt_login" : true,
+        "type" : "PHONE_MATCH"
+      },
+      {
+        "id" : "casvf_XeyF_qQDTIWjdv7YY2CxsjCaQ0ZnS4uQxjLs20Ywt3AI7_4UwBPpYZvFXksqGCWwSkv3Iz-OY-Aksw2lSWr_S5DRTBAaUEDt8dP1mK8WC5UbqblaBOCYdgIJ9QYXGproU_ZGwbvvgiuVMt9FTr9NNfGMRccXCQ-B3vhZHyObZT3Th6MuSdSZQA9gnCU6E15oH6EeXgstqnlp_iC5zIgp8Xs3",
+        "identifier_last_verified_at" : null,
+        "provides_further_verification" : true,
+        "temporarily_disabled" : false,
+        "auto_prompt_login" : true,
+        "type" : "PHONE_BY_LINK"
+      },
+      {
+        "id" : "casvf_0nx_iIuebBUUGsY6xi0XxMCjJFeMEgKvBp4AYmj-Voag6pDadcr19OIq-cfU2JxxOPF1q4qM0mS62Q1NVk3fR7RBdSQsKK6lcV3upjT-BFTOoSvNsVVpvGfa0ZnyiUw633AoWbYFEJtPYY3TUgQkOtXhtZTIceSpxcqKgtYG1zxU-WvAqklZnlM_pAZHeFQd9IycphzA2S_2Cvim1w7ZnQe6",
+        "identifier_last_verified_at" : null,
+        "provides_further_verification" : true,
+        "temporarily_disabled" : false,
+        "auto_prompt_login" : true,
+        "type" : "EMAIL_BY_LINK"
+      },
+      {
+        "id" : "casvf_i6nizRgA1z0ObxT35Ieu9OOvQKD2xyWZlu_HYAGL4C4lFwn3Wot0tFtcdOsCGoYlki04KEhqDoO82ezPywpS5Lhztr3kAEtxdj9-4vk7M1zXrooeNZNs3qxIZQpeeHeem93cXDjoiQ-DrW6XgjevHAz5OX0Szmc_XRiDxmHYaNs363iIzFtc9iic8Z7kOjMTfCBSYH_HIm7ztRR80FQXp4PV",
+        "identifier_last_verified_at" : null,
+        "provides_further_verification" : true,
+        "temporarily_disabled" : false,
+        "auto_prompt_login" : true,
+        "type" : "SNA"
+      },
+      {
+        "id" : "casvf_gBmB5dUulDl-B3wZ62oa0RYs-gO4SS7EhturX2sSOJowi3R_pcgzZXVSjiYCrKlJMMQvWqCLTZ7z3fyc_o41YipJwnQIUGeDstQcsD3UfiDE-ug_lseyF-uiwBaZBKV5gjGcKdXQF3PZqxVB4lzH0vRxRR4N4vLFZZVr1OAmTxhhAW2t3mUBdBwjcaKKd9dc4V4XSYtlTMjugvpyDtAgJKe5",
+        "identifier_last_verified_at" : null,
+        "provides_further_verification" : true,
+        "temporarily_disabled" : false,
+        "auto_prompt_login" : true,
+        "type" : "LINK_AUTH_TOKEN"
+      },
+      {
+        "id" : "casvf_z1fs2nJl52CCARpx-5GakzAgNKc3tY5cS5sOCC-OV0AX8yF7vsWqiJ_V9N5ZgEdA8MX3cBqt1m4Y-PQhw4TLlnJJ69m0YR7w7N-5IlB8XlnT6D63RFUHy4KrO5mxbTjsj4yq-0uPcMd1Ds_D9nQ_aRGmj2q5ZN1XdUXHWm_rLxPOM7B0BcDJ2P0GhOiTyQHCtQQV1YCrzkcTqGZIdJircOPF",
+        "identifier_last_verified_at" : null,
+        "provides_further_verification" : true,
+        "temporarily_disabled" : false,
+        "auto_prompt_login" : true,
+        "type" : "ID_VERIFICATION"
+      }
+    ],
+    "redacted_phone_number" : "+1********12",
+    "client_secret" : "pscs_AVsCY5Vh2bAHedFEEkmOi26MDzuJ_9-xYSE21d-YnMTUATMN3S3oh-25W8ffnnI3WOTo21hL080FFlJ0b4FYPgLdYcOE-SqOh6hJEQD4QBOXQd3H74VV6yxorhVQ-GUZHEkuL7TuMNSUaCZb1x0r7IHEmNv4dMCqnbMMsJmueg8XtAT22X7oEiXwcYZcSL4Tlq-7bUFZYjU3F9t4pS5zaYzhpR0fdSeK9RNH3vFZ2HGe3YygTVkiRb-SvKQae-9ZMFo7BNhWVD1w3xmU7cnFHJN0Mw7okeHLtXV3RmiLOMNu8IAXUw2hO9nClvgwCDkzf2OtKxiqzHAK0jETDIuLR-fVMga-ttkVKQylX-TAL2TJXCGRRdrLZ1OOyobzmOYsa7Mcii3PxCLELFlLDiLax9zuAW5xgKqMuUimhZli-ULxFERREg1KecrNzuaVG8ormQNB0DpJwfRTweKJOlQtvzgNi8kGLnK1hF5dKg",
+    "minimum_authentication_level" : "1FA",
+    "unredacted_phone_number" : null,
+    "redacted_formatted_phone_number" : "(***) *** **12",
+    "downscoped_client_secret" : null
+  }
+}

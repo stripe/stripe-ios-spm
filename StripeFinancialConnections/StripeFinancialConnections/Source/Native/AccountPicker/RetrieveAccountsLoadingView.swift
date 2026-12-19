@@ -1,0 +1,72 @@
+//
+//  RetrieveAccountsLoadingView.swift
+//  StripeFinancialConnections
+//
+//  Created by Krisjanis Gaidis on 1/8/24.
+//
+
+import Foundation
+@_spi(InternalOnlyAPI) import StripeUICore
+import UIKit
+
+final class RetrieveAccountsLoadingView: UIView {
+
+    init(institutionIconUrl: String?, appearance: FinancialConnectionsAppearance = .stripe) {
+        super.init(frame: .zero)
+        let paneLayoutView = PaneLayoutView(
+            contentView: PaneLayoutView.createContentView(
+                iconView: {
+                    if let institutionIconUrl = institutionIconUrl {
+                        let institutionIconView = InstitutionIconView()
+                        institutionIconView.setImageUrl(institutionIconUrl)
+                        return institutionIconView
+                    } else {
+                        return nil
+                    }
+                }(),
+                title: STPLocalizedString(
+                    "Retrieving accounts...",
+                    "The title of the loading screen that appears when a user just logged into their bank account, and now is waiting for their bank accounts to load. Once the bank accounts are loaded, user will be able to pick the bank account they want to to use for things like payments."
+                ),
+                subtitle: nil,
+                contentView: {
+                    let rows = (0..<4).map { _ in
+                        ShimmeringAccountPickerRow(
+                            backgroundColor: appearance.colors.surfaceSecondary
+                        )
+                    }
+                    let verticalStackView = UIStackView(arrangedSubviews: rows)
+                    verticalStackView.axis = .vertical
+                    verticalStackView.spacing = 16
+                    return verticalStackView
+                }(),
+                appearance: appearance
+            ),
+            footerView: nil
+        )
+        paneLayoutView.addTo(view: self)
+    }
+
+    required init?(coder: NSCoder) {
+        fatalError("init(coder:) has not been implemented")
+    }
+}
+
+private class ShimmeringAccountPickerRow: ShimmeringView {
+
+    init(backgroundColor: UIColor) {
+        super.init(frame: .zero)
+        clipsToBounds = true
+        layer.cornerRadius = 12
+        self.backgroundColor = backgroundColor
+
+        translatesAutoresizingMaskIntoConstraints = false
+        NSLayoutConstraint.activate([
+            heightAnchor.constraint(equalToConstant: 76),
+        ])
+    }
+
+    required init?(coder: NSCoder) {
+        fatalError("init(coder:) has not been implemented")
+    }
+}
